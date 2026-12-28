@@ -109,39 +109,76 @@ demo: "https://huggingface.co/spaces/zico2m/comments-analyzer",
 
 featured: false
 }
+,
+{
+  id: 4,
+  slug: "zakarya-interactive-portfolio",
 
+  titleEn: "Zakarya | Interactive Portfolio",
+  titleAr: "زكريا | الموقع الشخصي التفاعلي",
 
+  descriptionEn:
+    "A modern, bilingual personal portfolio developed using React and TypeScript. The website showcases academic qualifications, technical skills, projects, and certificates through a responsive interface. It supports Arabic and English, light and dark themes, interactive project details, and an integrated AI assistant that allows visitors to ask questions about Zakarya's background and work.",
 
+  descriptionAr:
+    "موقع شخصي تفاعلي ثنائي اللغة تم تطويره باستخدام React وTypeScript لعرض المؤهلات الأكاديمية والمهارات التقنية والمشاريع والشهادات. يتميز بتصميم متجاوب يدعم العربية والإنجليزية والوضعين الفاتح والداكن، مع عرض تفاعلي لتفاصيل المشاريع ودمج مساعد ذكي يتيح للزوار طرح الأسئلة حول زكريا وخلفيته الأكاديمية ومشاريعه.",
+
+  categoryEn: "Web Development & Interactive Portfolio",
+  categoryAr: "تطوير الويب والمواقع التفاعلية",
+
+  image: "/projects/portfolio.jpg",
+
+  technologies: [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Responsive Design"
+  ],
+
+  github:
+    "https://github.com/zico3m/Zakarya-Interactive-Portfolio",
+
+  featured: false
+},
+
+{
+  id: 5,
+  slug: "zakarya-ai-assistant",
+
+  titleEn: "Zakarya AI Assistant | RAG-Powered Chatbot",
+  titleAr: "مساعد زكريا الذكي | نظام محادثة مدعوم بتقنية RAG",
+
+  descriptionEn:
+    "A bilingual AI-powered portfolio assistant designed to answer visitors' questions about Zakarya's education, skills, projects, and achievements. The system combines a structured JSON knowledge base, semantic retrieval using multilingual embeddings, and Qwen through the Groq API to generate context-grounded responses. It includes a FastAPI backend, conversation memory, and independent visitor sessions. The assistant is deployed on Render and integrated with the personal portfolio.",
+
+  descriptionAr:
+    "مساعد ذكي ثنائي اللغة للإجابة عن أسئلة زوار الموقع حول المؤهلات الأكاديمية والمهارات والمشاريع والإنجازات. يجمع النظام بين قاعدة معرفة منظمة بصيغة JSON والاسترجاع الدلالي باستخدام التمثيلات المتجهية متعددة اللغات ونموذج Qwen عبر Groq API لتوليد إجابات مستندة إلى المعلومات المتاحة. يتضمن واجهة خلفية باستخدام FastAPI وذاكرة محادثة وجلسات مستقلة للزوار، وهو مستضاف على Render ومدمج مع الموقع الشخصي.",
+
+  categoryEn: "Artificial Intelligence & RAG Systems",
+  categoryAr: "الذكاء الاصطناعي وأنظمة الاسترجاع المعزز بالتوليد",
+
+  image: "/projects/ai-assistant.jpg",
+
+  technologies: [
+    "Python",
+    "FastAPI",
+    "Groq API",
+    "Qwen",
+    "RAG",
+    "Hugging Face",
+    "Multilingual Embeddings",
+    "JSON",
+    "REST API"
+  ],
+
+  github:
+    "https://github.com/zico3m/zakarya-ai-assistant",
+
+  featured: false
+}
 ]
 
-// export const projectsData = [
-//   {
-//     id: 1,
-//     titleEn: "Nabaa | AI-Powered News Platform",
-//     titleAr: "منصة نبأ | منصة أخبار مدعومة بالذكاء الاصطناعي",
-//     descriptionEn: "An intelligent news aggregation platform that uses NLP to categorize, summarize, and recommend news articles based on user preferences.",
-//     descriptionAr: "منصة تجميع أخبار ذكية تستخدم معالجة اللغة الطبيعية (NLP) لتصنيف وتلخيص واقتراح المقالات الإخبارية بناءً على تفضيلات المستخدم.",
-//     categoryEn: "Artificial Intelligence",
-//     categoryAr: "الذكاء الاصطناعي",
-//     image: "/public/images/image.jpg", // ضع صورة المشروع في مجلد public/projects
-//     technologies: ["Python", "NLP", "React", "FastAPI", "PostgreSQL"],
-//     github: "https://github.com/zico2m/nabaa",
-//     demo: "https://nabaa-demo.com",
-//     featured: true,
-//     slug: "nabaa-ai-news",
-//   },
-//   {
-//     id: 2,
-//     titleEn: "E-Commerce Dashboard",
-//     titleAr: "لوحة تحكم متجر إلكتروني",
-//     descriptionEn: "A comprehensive analytics dashboard for tracking sales, inventory, and customer behavior with interactive data visualizations.",
-//     descriptionAr: "لوحة تحكم تحليلية شاملة لتتبع المبيعات والمخزون وسلوك العملاء مع تصورات بيانات تفاعلية.",
-//     categoryEn: "Data Analytics",
-//     categoryAr: "تحليل البيانات",
-//     image: "/projects/dashboard.jpg",
-//     technologies: ["React", "TypeScript", "Tailwind CSS", "Chart.js", "Firebase"],
-//     github: "https://github.com/zico2m/ecommerce-dashboard",
-//     featured: false,
-//     slug: "ecommerce-dashboard",
-//   }
-// ]
