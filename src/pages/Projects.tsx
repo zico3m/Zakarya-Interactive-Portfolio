@@ -26,9 +26,8 @@ interface ProjectsProps {
 
 export default function Projects({
   isRTL,
-  onBack,
+  onBack: _onBack,
 }: ProjectsProps) {
-
   const projects: Project[] = Array.isArray(projectsData)
     ? projectsData
     : []
