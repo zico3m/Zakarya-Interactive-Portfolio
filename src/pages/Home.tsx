@@ -8,6 +8,7 @@ import Projects from './Projects'
 
 import { translations } from '../data/translations/translations'
 import ChatWidget from './ChatWidget'
+
 type Lang = 'en' | 'ar'
 type Theme = 'dark' | 'light'
 
@@ -46,16 +47,8 @@ function App() {
   const [returnToEducation, setReturnToEducation] = useState(false)
   const [scrollProgress, setScrollProgress] = useState(0)
 
-  /* ====================================== */
-  /* Translations                           */
-  /* ====================================== */
-
   const t = translations[lang]
   const isRTL = lang === 'ar'
-
-  /* ====================================== */
-  /* Language & Theme                       */
-  /* ====================================== */
 
   const toggleLang = () =>
     setLang((previous) => (previous === 'en' ? 'ar' : 'en'))
@@ -245,10 +238,10 @@ function App() {
           <button
             type="button"
             onClick={() => scrollToSection('home')}
-            className="text-2xl font-extrabold tracking-tight transition hover:text-cyan-400"
+            className="text-2xl font-extrabold tracking-tight transition hover:text-sky-400"
           >
             Zakarya
-            <span className="text-cyan-400">.</span>
+            <span className="text-sky-400">.</span>
           </button>
 
           {/* Desktop Navigation */}
@@ -263,15 +256,15 @@ function App() {
                   key={item.key}
                   type="button"
                   onClick={() => scrollToSection(item.key)}
-                  className={`group relative transition hover:text-cyan-400 ${isActive
-                    ? 'font-semibold text-cyan-400'
+                  className={`group relative transition hover:text-sky-400 ${isActive
+                    ? 'font-semibold text-sky-400'
                     : 'text-[var(--text-300)]'
                     }`}
                 >
                   {t[item.labelKey]}
 
                   <span
-                    className={`absolute -bottom-1.5 start-0 h-0.5 rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 transition-all duration-300 ${isActive ? 'w-full' : 'w-0 group-hover:w-full'
+                    className={`absolute -bottom-1.5 start-0 h-0.5 rounded-full bg-gradient-to-r from-sky-400 via-blue-500 to-indigo-500 transition-all duration-300 ${isActive ? 'w-full' : 'w-0 group-hover:w-full'
                       }`}
                   />
                 </button>
@@ -291,7 +284,7 @@ function App() {
                   : 'Switch to English'
               }
               title={lang === 'en' ? 'العربية' : 'English'}
-              className="group flex items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-white/[0.02] px-3 py-2 text-sm font-medium text-[var(--text-300)] transition-all duration-300 hover:-translate-y-0.5 hover:border-cyan-500/50 hover:bg-cyan-500/10 hover:text-cyan-400"
+              className="group flex items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-white/[0.02] px-3 py-2 text-sm font-medium text-[var(--text-300)] transition-all duration-300 hover:-translate-y-0.5 hover:border-sky-500/50 hover:bg-sky-500/10 hover:text-sky-400"
             >
               <svg
                 className="h-4 w-4 transition-transform duration-300 group-hover:rotate-12"
@@ -322,7 +315,7 @@ function App() {
                   : 'Switch to dark mode'
               }
               title={theme === 'dark' ? t.light : t.dark}
-              className="group relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-[var(--border-subtle)] bg-white/[0.02] text-[var(--text-300)] transition-all duration-300 hover:-translate-y-0.5 hover:border-cyan-500/50 hover:bg-cyan-500/10 hover:text-cyan-400"
+              className="group relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-[var(--border-subtle)] bg-white/[0.02] text-[var(--text-300)] transition-all duration-300 hover:-translate-y-0.5 hover:border-sky-500/50 hover:bg-sky-500/10 hover:text-sky-400"
             >
               <svg
                 className={`absolute h-4 w-4 transition-all duration-500 ${theme === 'dark'
@@ -364,7 +357,7 @@ function App() {
             <button
               type="button"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-white/[0.02] text-[var(--text-300)] transition-all hover:border-cyan-500/50 hover:text-cyan-400 md:hidden"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-white/[0.02] text-[var(--text-300)] transition-all hover:border-sky-500/50 hover:text-sky-400 md:hidden"
               aria-label="Toggle menu"
               aria-expanded={isMenuOpen}
             >
@@ -404,13 +397,13 @@ function App() {
                     type="button"
                     onClick={() => scrollToSection(item.key)}
                     className={`flex items-center justify-between rounded-lg px-3 py-2.5 text-start transition ${isActive
-                      ? 'bg-cyan-500/10 font-semibold text-cyan-400'
-                      : 'text-[var(--text-300)] hover:bg-white/[0.03] hover:text-cyan-400'
+                      ? 'bg-sky-500/10 font-semibold text-sky-400'
+                      : 'text-[var(--text-300)] hover:bg-white/[0.03] hover:text-sky-400'
                       }`}
                   >
                     {t[item.labelKey]}
                     {isActive && (
-                      <span className="h-1.5 w-1.5 rounded-full bg-cyan-400" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-sky-400" />
                     )}
                   </button>
                 )
@@ -434,9 +427,9 @@ function App() {
             id="home"
             className="relative mx-auto min-h-[calc(100vh-80px)] max-w-7xl scroll-mt-24 px-6 py-12 md:py-16"
           >
-            {/* Background Effects */}
-            <div className="animate-orb pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-cyan-500/10 blur-[120px]" />
-            <div className="animate-orb-reverse pointer-events-none absolute -right-40 bottom-20 h-96 w-96 rounded-full bg-blue-500/10 blur-[120px]" />
+            {/* Background Effects — GPU accelerated + lighter on mobile */}
+            <div className="hero-orb animate-orb pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-sky-500/10" />
+            <div className="hero-orb animate-orb-reverse pointer-events-none absolute -right-40 bottom-20 h-96 w-96 rounded-full bg-indigo-500/10" />
             <div
               className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(148,163,184,0.04)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.04)_1px,transparent_1px)] bg-[length:60px_60px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]"
               aria-hidden="true"
@@ -449,10 +442,10 @@ function App() {
 
               <section className="relative z-10 order-2 md:order-1">
                 {/* Greeting Pill */}
-                <p className="animate-fade-up mb-6 inline-flex items-center gap-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-4 py-1.5 text-sm font-medium text-cyan-300 backdrop-blur">
+                <p className="animate-fade-up mb-6 inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-4 py-1.5 text-sm font-medium text-sky-300 backdrop-blur">
                   <span className="relative flex h-2 w-2">
-                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan-400 opacity-75" />
-                    <span className="relative inline-flex h-2 w-2 rounded-full bg-cyan-400" />
+                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-sky-400 opacity-75" />
+                    <span className="relative inline-flex h-2 w-2 rounded-full bg-sky-400" />
                   </span>
                   {t.helloIm}
                 </p>
@@ -460,7 +453,7 @@ function App() {
                 {/* Name */}
                 <h1 className="animate-fade-up-d1 mb-5 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
                   Zakarya{' '}
-                  <span className="animate-gradient bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+                  <span className="animate-gradient bg-gradient-to-r from-sky-400 via-blue-500 to-indigo-500 bg-clip-text text-transparent">
                     Al-Sultan
                   </span>
                 </h1>
@@ -475,7 +468,7 @@ function App() {
                   <button
                     type="button"
                     onClick={() => scrollToSection('projects')}
-                    className="group/btn relative flex items-center gap-3 overflow-hidden rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 px-7 py-3.5 font-semibold text-white shadow-lg shadow-cyan-500/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_15px_50px_-10px_rgba(6,182,212,0.7)]"
+                    className="group/btn relative flex items-center gap-3 overflow-hidden rounded-lg bg-gradient-to-r from-sky-500 via-blue-500 to-indigo-500 px-7 py-3.5 font-semibold text-white shadow-lg shadow-sky-500/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_15px_50px_-10px_rgba(56,189,248,0.7)]"
                   >
                     <span className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover/btn:translate-x-full" />
                     <span className="relative">{t.viewWork}</span>
@@ -487,7 +480,7 @@ function App() {
                   <a
                     href="/Zakarya_Al_Kadahi_CV.pdf"
                     download
-                    className="group inline-flex items-center gap-2 rounded-lg border border-[var(--border-600)] bg-white/[0.02] px-7 py-3.5 font-semibold text-[var(--text-200)] transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400 hover:bg-cyan-500/5 hover:text-cyan-400"
+                    className="group inline-flex items-center gap-2 rounded-lg border border-[var(--border-600)] bg-white/[0.02] px-7 py-3.5 font-semibold text-[var(--text-200)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-400 hover:bg-sky-500/5 hover:text-sky-400"
                   >
                     <svg
                       className="h-5 w-5 transition-transform duration-300 group-hover:-translate-y-0.5"
@@ -514,7 +507,7 @@ function App() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="GitHub"
-                    className="group flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-white/[0.02] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:bg-cyan-500/10 hover:text-cyan-400"
+                    className="group flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-white/[0.02] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-500/50 hover:bg-sky-500/10 hover:text-sky-400"
                   >
                     <svg
                       className="h-5 w-5"
@@ -530,7 +523,7 @@ function App() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="LinkedIn"
-                    className="group flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-white/[0.02] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:bg-cyan-500/10 hover:text-cyan-400"
+                    className="group flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-white/[0.02] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-500/50 hover:bg-sky-500/10 hover:text-sky-400"
                   >
                     <svg
                       className="h-5 w-5"
@@ -544,7 +537,7 @@ function App() {
                   <a
                     href="mailto:zico2001s@yahoo.com"
                     aria-label="Email"
-                    className="group flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-white/[0.02] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:bg-cyan-500/10 hover:text-cyan-400"
+                    className="group flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-white/[0.02] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-500/50 hover:bg-sky-500/10 hover:text-sky-400"
                   >
                     <svg
                       className="h-5 w-5"
@@ -587,17 +580,17 @@ function App() {
 
               <section className="animate-fade-up relative order-1 flex items-center justify-center md:order-2 md:justify-end md:pe-10">
                 {/* Outer Rotating Dashed Ring */}
-                <div className="animate-spin-slow absolute h-72 w-72 rounded-full border-2 border-dashed border-cyan-500/20 sm:h-80 sm:w-80 md:h-96 md:w-96 lg:h-[28rem] lg:w-[28rem]" />
+                <div className="animate-spin-slow absolute h-72 w-72 rounded-full border-2 border-dashed border-sky-500/20 sm:h-80 sm:w-80 md:h-96 md:w-96 lg:h-[28rem] lg:w-[28rem]" />
 
                 {/* Middle Solid Ring */}
-                <div className="absolute h-60 w-60 rounded-full border border-cyan-500/10 sm:h-72 sm:w-72 md:h-80 md:w-80 lg:h-96 lg:w-96" />
+                <div className="absolute h-60 w-60 rounded-full border border-sky-500/10 sm:h-72 sm:w-72 md:h-80 md:w-80 lg:h-96 lg:w-96" />
 
                 {/* Glow */}
-                <div className="animate-orb absolute h-52 w-52 rounded-full bg-blue-500/15 blur-3xl sm:h-60 sm:w-60 md:h-72 md:w-72" />
+                <div className="hero-glow animate-orb absolute h-52 w-52 rounded-full bg-blue-500/15 sm:h-60 sm:w-60 md:h-72 md:w-72" />
 
                 {/* Image Wrapper */}
                 <div className="relative z-10 md:translate-x-4 lg:translate-x-8">
-                  <div className="relative h-52 w-52 overflow-hidden rounded-full border-4 border-cyan-500/30 shadow-2xl shadow-cyan-500/25 sm:h-60 sm:w-60 md:h-72 md:w-72 lg:h-80 lg:w-80">
+                  <div className="relative h-52 w-52 overflow-hidden rounded-full border-4 border-sky-500/30 shadow-2xl shadow-sky-500/25 sm:h-60 sm:w-60 md:h-72 md:w-72 lg:h-80 lg:w-80">
                     <img
                       src="/images/zico.jpg"
                       alt="Zakarya Al-Sultan"
@@ -606,13 +599,13 @@ function App() {
                     <div className="absolute inset-0 bg-gradient-to-t from-[var(--bg)]/60 via-transparent to-transparent" />
                   </div>
 
-                  {/* Decorative Dots — 6 floating */}
-                  <div className="animate-orb pointer-events-none absolute -left-3 top-1/4 h-3 w-3 rounded-full bg-cyan-400 shadow-[0_0_20px_rgba(34,211,238,0.9)]" />
-                  <div className="animate-orb-reverse pointer-events-none absolute -right-2 top-1/3 h-2 w-2 rounded-full bg-blue-400 shadow-[0_0_20px_rgba(59,130,246,0.9)]" />
-                  <div className="animate-orb pointer-events-none absolute bottom-1/4 -left-1 h-2.5 w-2.5 rounded-full bg-purple-400 shadow-[0_0_20px_rgba(168,85,247,0.9)]" />
-                  <div className="animate-orb-reverse pointer-events-none absolute -right-3 bottom-1/3 h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_20px_rgba(16,185,129,0.9)]" />
-                  <div className="animate-orb pointer-events-none absolute -top-1 left-1/2 h-1.5 w-1.5 rounded-full bg-cyan-300 shadow-[0_0_15px_rgba(34,211,238,0.9)]" />
-                  <div className="animate-orb-reverse pointer-events-none absolute -bottom-2 right-1/4 h-2.5 w-2.5 rounded-full bg-amber-400 shadow-[0_0_20px_rgba(245,158,11,0.9)]" />
+                  {/* Decorative Dots — 6 floating (hidden on small screens) */}
+                  <div className="dot-float animate-orb pointer-events-none absolute -left-3 top-1/4 h-3 w-3 rounded-full bg-sky-400 shadow-[0_0_20px_rgba(56,189,248,0.9)]" />
+                  <div className="dot-float animate-orb-reverse pointer-events-none absolute -right-2 top-1/3 h-2 w-2 rounded-full bg-blue-400 shadow-[0_0_20px_rgba(59,130,246,0.9)]" />
+                  <div className="dot-float animate-orb pointer-events-none absolute bottom-1/4 -left-1 h-2.5 w-2.5 rounded-full bg-violet-400 shadow-[0_0_20px_rgba(167,139,250,0.9)]" />
+                  <div className="dot-float animate-orb-reverse pointer-events-none absolute -right-3 bottom-1/3 h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_20px_rgba(16,185,129,0.9)]" />
+                  <div className="dot-float animate-orb pointer-events-none absolute -top-1 left-1/2 h-1.5 w-1.5 rounded-full bg-sky-300 shadow-[0_0_15px_rgba(56,189,248,0.9)]" />
+                  <div className="dot-float animate-orb-reverse pointer-events-none absolute -bottom-2 right-1/4 h-2.5 w-2.5 rounded-full bg-amber-400 shadow-[0_0_20px_rgba(245,158,11,0.9)]" />
                 </div>
               </section>
             </div>
@@ -621,96 +614,113 @@ function App() {
             {/* HERO STATS                             */}
             {/* ====================================== */}
 
-          <div className="animate-fade-up-d5 relative mt-16 grid grid-cols-2 gap-4 sm:grid-cols-4 md:mt-20 md:gap-6">
+            <div className="animate-fade-up-d5 relative mt-16 grid grid-cols-2 gap-4 sm:grid-cols-4 md:mt-20 md:gap-6">
+              {stats.map((stat, idx) => {
+                const handleStatClick = () => {
+                  switch (idx) {
+                    case 0:
+                    case 1:
+                      scrollToSection('skills')
+                      break
+                    case 2:
+                      scrollToSection('projects')
+                      break
+                    case 3:
+                      setCurrentPage('certificates')
+                      window.scrollTo({ top: 0, behavior: 'instant' })
+                      break
+                    default:
+                      break
+                  }
+                }
 
-  {stats.map((stat, idx) => {
+                return (
+                  <button
+                    key={stat.label}
+                    type="button"
+                    onClick={handleStatClick}
+                    aria-label={
+                      isRTL
+                        ? `انقر لعرض ${stat.label}`
+                        : `Click to view ${stat.label}`
+                    }
+                    className="stat-card group relative w-full cursor-pointer overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] p-4 text-center backdrop-blur transition-all duration-300 hover:-translate-y-1 hover:border-sky-500/40 hover:shadow-[0_20px_50px_-20px_rgba(56,189,248,0.5)] focus-visible:outline-2 focus-visible:outline-sky-400 md:p-5"
+                    style={{ animationDelay: `${idx * 0.08}s` }}
+                  >
+                    {/* Top Gradient Line */}
+                    <div className="absolute inset-x-0 top-0 h-0.5 bg-gradient-to-r from-sky-400 via-blue-500 to-indigo-500 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 
-    const handleStatClick = () => {
-      switch (idx) {
-        case 0:
-          // Artificial Intelligence
-          scrollToSection('skills')
-          break
+                    {/* Click indicator — arrow ↗ */}
+                    <span
+                      className="pointer-events-none absolute end-2 top-2 flex h-5 w-5 items-center justify-center rounded-full bg-sky-500/10 text-sky-400 opacity-0 transition-all duration-300 group-hover:opacity-100"
+                      aria-hidden="true"
+                    >
+                      <svg
+                        className="h-3 w-3"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={2.5}
+                          d="M7 17L17 7M17 7H7M17 7v10"
+                        />
+                      </svg>
+                    </span>
 
-        case 1:
-          // Information Systems
-          scrollToSection('skills')
-          break
+                    {/* Value */}
+                    <div className="flex items-baseline justify-center gap-0.5">
+                      <span className="bg-gradient-to-r from-sky-400 to-indigo-500 bg-clip-text text-3xl font-extrabold text-transparent md:text-4xl">
+                        {stat.value}
+                      </span>
+                      {stat.suffix && (
+                        <span className="text-lg font-bold text-sky-400/80 md:text-xl">
+                          {stat.suffix}
+                        </span>
+                      )}
+                    </div>
 
-        case 2:
-          // Technical Projects
-          scrollToSection('projects')
-          break
+                    {/* Label */}
+                    <div className="mt-1 text-xs text-[var(--text-400)] md:text-sm">
+                      {stat.label}
+                    </div>
+                  </button>
+                )
+              })}
+            </div>
 
-        case 3:
-          // Certificates
-          setCurrentPage('certificates')
-          window.scrollTo({ top: 0, behavior: 'instant' })
-          break
-
-        default:
-          break
-      }
-    }
-
-    return (
-      <button
-        key={stat.label}
-        type="button"
-        onClick={handleStatClick}
-        className="group relative w-full cursor-pointer overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] p-4 text-center backdrop-blur transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/40 hover:shadow-[0_20px_50px_-20px_rgba(6,182,212,0.5)] focus-visible:outline-2 focus-visible:outline-cyan-400 md:p-5"
-        style={{ animationDelay: `${idx * 0.08}s` }}
-      >
-
-        {/* Top Gradient Line */}
-        <div className="absolute inset-x-0 top-0 h-0.5 bg-gradient-to-r from-cyan-400 via-sky-400 to-blue-500 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-
-        {/* Value */}
-        <div className="flex items-baseline justify-center gap-0.5">
-          <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-3xl font-extrabold text-transparent md:text-4xl">
-            {stat.value}
-          </span>
-
-          {stat.suffix && (
-            <span className="text-lg font-bold text-cyan-400/80 md:text-xl">
-              {stat.suffix}
-            </span>
-          )}
-        </div>
-
-        {/* Label */}
-        <div className="mt-1 text-xs text-[var(--text-400)] md:text-sm">
-          {stat.label}
-        </div>
-
-      </button>
-    )
-  })}
-
-</div>
             {/* ====================================== */}
-            {/* SCROLL HINT                            */}
+            {/* SCROLL HINT — interactive indicator    */}
             {/* ====================================== */}
 
-            <div className="relative mt-12 flex flex-col items-center gap-2 text-[var(--text-400)] md:mt-16">
+            <button
+              type="button"
+              onClick={() => scrollToSection('education')}
+              aria-label={isRTL ? 'انزل للقسم التالي' : 'Scroll to next section'}
+              className="group relative mx-auto mt-12 flex cursor-pointer flex-col items-center gap-2 text-[var(--text-400)] transition-colors hover:text-sky-400 md:mt-16"
+            >
               <span className="text-[10px] font-semibold uppercase tracking-[0.3em]">
                 {isRTL ? 'اسحب للأسفل' : 'Scroll Down'}
               </span>
-              <svg
-                className="animate-scroll-hint h-5 w-5 text-cyan-400"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                aria-hidden="true"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M19 14l-7 7m0 0l-7-7m7 7V3"
-                />
-              </svg>
-            </div>
+              <span className="relative flex h-9 w-9 items-center justify-center rounded-full border border-sky-500/30 bg-sky-500/5 transition-all duration-300 group-hover:scale-110 group-hover:border-sky-400 group-hover:bg-sky-500/15">
+                <svg
+                  className="animate-scroll-hint h-4 w-4 text-sky-400"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M19 14l-7 7m0 0l-7-7m7 7V3"
+                  />
+                </svg>
+              </span>
+            </button>
           </main>
 
           {/* ====================================== */}
@@ -774,19 +784,19 @@ function App() {
             className="relative scroll-mt-24 px-6 py-20 md:py-28"
           >
             <div className="mx-auto max-w-5xl">
-              <div className="relative overflow-hidden rounded-3xl border border-[var(--border-subtle)] bg-gradient-to-br from-cyan-500/[0.08] via-slate-900/30 to-indigo-500/[0.08] p-10 text-center backdrop-blur md:p-16">
+              <div className="relative overflow-hidden rounded-3xl border border-[var(--border-subtle)] bg-gradient-to-br from-sky-500/[0.08] via-slate-900/30 to-indigo-500/[0.08] p-10 text-center backdrop-blur md:p-16">
                 {/* Decorative orbs */}
-                <div className="pointer-events-none absolute -top-24 left-1/2 h-48 w-96 -translate-x-1/2 rounded-full bg-cyan-500/20 blur-3xl" />
+                <div className="pointer-events-none absolute -top-24 left-1/2 h-48 w-96 -translate-x-1/2 rounded-full bg-sky-500/20 blur-3xl" />
                 <div className="pointer-events-none absolute -bottom-24 right-0 h-48 w-96 rounded-full bg-indigo-500/20 blur-3xl" />
 
                 <div className="relative">
-                  <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-cyan-400">
+                  <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-sky-400">
                     {isRTL ? 'تواصل' : 'Contact'}
                   </p>
 
                   <h2 className="mb-4 text-4xl font-extrabold tracking-tight md:text-5xl">
-                    <span className="animate-gradient bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-                      {isRTL ? "لنتحدث معاً" : "Let's Talk"}
+                    <span className="animate-gradient bg-gradient-to-r from-sky-400 via-blue-500 to-indigo-500 bg-clip-text text-transparent">
+                      {isRTL ? 'لنتحدث معاً' : "Let's Talk"}
                     </span>
                   </h2>
 
@@ -799,7 +809,7 @@ function App() {
                   <div className="flex flex-wrap items-center justify-center gap-4">
                     <a
                       href="mailto:zico2001s@yahoo.com"
-                      className="group/btn relative inline-flex items-center gap-2 overflow-hidden rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 px-7 py-3.5 font-semibold text-white shadow-lg shadow-cyan-500/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_15px_50px_-10px_rgba(6,182,212,0.7)]"
+                      className="group/btn relative inline-flex items-center gap-2 overflow-hidden rounded-xl bg-gradient-to-r from-sky-500 via-blue-500 to-indigo-500 px-7 py-3.5 font-semibold text-white shadow-lg shadow-sky-500/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_15px_50px_-10px_rgba(56,189,248,0.7)]"
                     >
                       <span className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover/btn:translate-x-full" />
                       <svg
@@ -825,7 +835,7 @@ function App() {
                       href="https://github.com/zico2m"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] px-7 py-3.5 font-semibold text-[var(--text-300)] transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400 hover:bg-cyan-500/5 hover:text-cyan-400"
+                      className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] px-7 py-3.5 font-semibold text-[var(--text-300)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-400 hover:bg-sky-500/5 hover:text-sky-400"
                     >
                       <svg
                         className="h-5 w-5"
@@ -842,7 +852,7 @@ function App() {
                       href="https://linkedin.com/in/zakarya"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] px-7 py-3.5 font-semibold text-[var(--text-300)] transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400 hover:bg-cyan-500/5 hover:text-cyan-400"
+                      className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] px-7 py-3.5 font-semibold text-[var(--text-300)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-400 hover:bg-sky-500/5 hover:text-sky-400"
                     >
                       LinkedIn
                     </a>
@@ -873,238 +883,202 @@ function App() {
           {/* FOOTER                                 */}
           {/* ====================================== */}
 
-         <footer className="relative overflow-hidden border-t border-[var(--border-subtle)] bg-[var(--bg)]">
+          <footer className="relative overflow-hidden border-t border-[var(--border-subtle)] bg-[var(--bg)]">
+            {/* Background Glow */}
+            <div className="pointer-events-none absolute -left-32 top-0 h-72 w-72 rounded-full bg-sky-500/5 blur-[100px]" />
+            <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-indigo-500/5 blur-[100px]" />
 
-  {/* Background Glow */}
-  <div className="pointer-events-none absolute -left-32 top-0 h-72 w-72 rounded-full bg-cyan-500/5 blur-[100px]" />
-  <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-blue-500/5 blur-[100px]" />
+            {/* Top Gradient Line */}
+            <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-sky-500/40 to-transparent" />
 
-  {/* Top Gradient Line */}
-  <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-cyan-500/40 to-transparent" />
+            <div className="relative mx-auto max-w-7xl px-6 pb-8 pt-16">
+              {/* Main Footer Content */}
+              <div className="grid gap-12 border-b border-[var(--border-subtle)] pb-12 md:grid-cols-3">
+                {/* Brand */}
+                <div className="space-y-5">
+                  <button
+                    type="button"
+                    onClick={() => scrollToSection('home')}
+                    className="group inline-flex items-center text-3xl font-extrabold tracking-tight"
+                  >
+                    <span className="transition-colors group-hover:text-sky-400">
+                      Zakarya
+                    </span>
+                    <span className="text-sky-400">.</span>
+                  </button>
 
-  <div className="relative mx-auto max-w-7xl px-6 pt-16 pb-8">
+                  <p className="max-w-sm text-sm leading-7 text-[var(--text-400)]">
+                    {isRTL
+                      ? 'خريج تقنية معلومات مهتم بتطوير البرمجيات والذكاء الاصطناعي ونظم المعلومات، وأسعى لبناء حلول تقنية ذكية تعالج تحديات واقعية.'
+                      : 'Information Technology graduate passionate about software development, artificial intelligence, and information systems. Focused on building intelligent solutions for real-world challenges.'}
+                  </p>
 
-    {/* Main Footer Content */}
-    <div className="grid gap-12 border-b border-[var(--border-subtle)] pb-12 md:grid-cols-3">
+                  {/* Expertise Tags */}
+                  <div className="flex flex-wrap gap-2">
+                    {['AI', 'Software', 'Data', 'IS'].map((skill) => (
+                      <span
+                        key={skill}
+                        className="rounded-full border border-sky-500/20 bg-sky-500/5 px-3 py-1 text-xs font-medium text-sky-400"
+                      >
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </div>
 
-      {/* Brand */}
-      <div className="space-y-5">
+                {/* Quick Links */}
+                <div className="md:justify-self-center">
+                  <h3 className="mb-6 text-sm font-bold uppercase tracking-widest text-[var(--text)]">
+                    {isRTL ? 'روابط سريعة' : 'Quick Links'}
+                  </h3>
 
-        <button
-          type="button"
-          onClick={() => scrollToSection('home')}
-          className="group inline-flex items-center text-3xl font-extrabold tracking-tight"
-        >
-          <span className="transition-colors group-hover:text-cyan-400">
-            Zakarya
-          </span>
-          <span className="text-cyan-400">.</span>
-        </button>
+                  <div className="grid grid-cols-2 gap-x-8 gap-y-4">
+                    {[
+                      { id: 'home', en: 'Home', ar: 'الرئيسية' },
+                      { id: 'education', en: 'Education', ar: 'التعليم' },
+                      { id: 'skills', en: 'Skills', ar: 'المهارات' },
+                      { id: 'projects', en: 'Projects', ar: 'المشاريع' },
+                      { id: 'about', en: 'About', ar: 'عني' },
+                      { id: 'contact', en: 'Contact', ar: 'التواصل' },
+                    ].map((link) => (
+                      <button
+                        key={link.id}
+                        type="button"
+                        onClick={() =>
+                          scrollToSection(link.id as NavKey)
+                        }
+                        className="group flex items-center gap-2 text-start text-sm text-[var(--text-400)] transition-colors duration-300 hover:text-sky-400"
+                      >
+                        <span className="h-1.5 w-1.5 rounded-full bg-sky-500/40 transition-all duration-300 group-hover:bg-sky-400 group-hover:shadow-[0_0_10px_rgba(56,189,248,0.7)]" />
+                        {isRTL ? link.ar : link.en}
+                      </button>
+                    ))}
+                  </div>
+                </div>
 
-        <p className="max-w-sm text-sm leading-7 text-[var(--text-400)]">
-          {isRTL
-            ? 'خريج تقنية معلومات مهتم بتطوير البرمجيات والذكاء الاصطناعي ونظم المعلومات، وأسعى لبناء حلول تقنية ذكية تعالج تحديات واقعية.'
-            : 'Information Technology graduate passionate about software development, artificial intelligence, and information systems. Focused on building intelligent solutions for real-world challenges.'}
-        </p>
+                {/* Connect */}
+                <div className="md:justify-self-end">
+                  <h3 className="mb-6 text-sm font-bold uppercase tracking-widest text-[var(--text)]">
+                    {isRTL ? 'لنتواصل' : "Let's Connect"}
+                  </h3>
 
-        {/* Expertise Tags */}
-        <div className="flex flex-wrap gap-2">
+                  <p className="mb-5 max-w-xs text-sm leading-7 text-[var(--text-400)]">
+                    {isRTL
+                      ? 'مهتم بالتعاون في المشاريع التقنية والفرص المهنية والأكاديمية.'
+                      : 'Open to collaboration on technology projects and professional or academic opportunities.'}
+                  </p>
 
-          {['AI', 'Software', 'Data', 'IS'].map((skill) => (
-            <span
-              key={skill}
-              className="rounded-full border border-cyan-500/20 bg-cyan-500/5 px-3 py-1 text-xs font-medium text-cyan-400"
-            >
-              {skill}
-            </span>
-          ))}
+                  {/* Social Links */}
+                  <div className="flex flex-wrap gap-3">
+                    <a
+                      href="https://github.com/zico2m"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="GitHub"
+                      className="group flex h-11 w-11 items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-500/50 hover:bg-sky-500/10 hover:text-sky-400"
+                    >
+                      <svg
+                        className="h-5 w-5"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016-.01c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.69.8.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
+                      </svg>
+                    </a>
 
-        </div>
+                    <a
+                      href="https://linkedin.com/in/zakarya"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="LinkedIn"
+                      className="group flex h-11 w-11 items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-500/50 hover:bg-sky-500/10 hover:text-sky-400"
+                    >
+                      <svg
+                        className="h-5 w-5"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.23 0z" />
+                      </svg>
+                    </a>
 
-      </div>
+                    <a
+                      href="mailto:zico2001s@yahoo.com"
+                      aria-label="Email"
+                      className="group flex h-11 w-11 items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-500/50 hover:bg-sky-500/10 hover:text-sky-400"
+                    >
+                      <svg
+                        className="h-5 w-5"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth={1.8}
+                        aria-hidden="true"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                        />
+                      </svg>
+                    </a>
+                  </div>
 
-      {/* Quick Links */}
-      <div className="md:justify-self-center">
+                  <a
+                    href="mailto:zico2001s@yahoo.com"
+                    className="mt-5 inline-block text-sm text-[var(--text-400)] transition hover:text-sky-400"
+                    dir="ltr"
+                  >
+                    zico2001s@yahoo.com
+                  </a>
+                </div>
+              </div>
 
-        <h3 className="mb-6 text-sm font-bold uppercase tracking-widest text-[var(--text)]">
-          {isRTL ? 'روابط سريعة' : 'Quick Links'}
-        </h3>
+              {/* Bottom Footer */}
+              <div className="flex flex-col items-center justify-between gap-5 pt-8 text-center sm:flex-row sm:text-start">
+                <p className="text-xs text-[var(--text-400)]">
+                  © {new Date().getFullYear()} Zakarya Al-Sultan.{' '}
+                  {isRTL ? 'جميع الحقوق محفوظة.' : 'All rights reserved.'}
+                </p>
 
-        <div className="grid grid-cols-2 gap-x-8 gap-y-4">
-
-          {[
-            { id: 'home', en: 'Home', ar: 'الرئيسية' },
-            { id: 'education', en: 'Education', ar: 'التعليم' },
-            { id: 'skills', en: 'Skills', ar: 'المهارات' },
-            { id: 'projects', en: 'Projects', ar: 'المشاريع' },
-            { id: 'about', en: 'About', ar: 'عني' },
-            { id: 'contact', en: 'Contact', ar: 'التواصل' },
-          ].map((link) => (
-
-            <button
-              key={link.id}
-              type="button"
-              onClick={() =>
-                scrollToSection(link.id as NavKey)
-              }
-              className="group flex items-center gap-2 text-start text-sm text-[var(--text-400)] transition-colors duration-300 hover:text-cyan-400"
-            >
-
-              <span className="h-1.5 w-1.5 rounded-full bg-cyan-500/40 transition-all duration-300 group-hover:bg-cyan-400 group-hover:shadow-[0_0_10px_rgba(34,211,238,0.7)]" />
-
-              {isRTL ? link.ar : link.en}
-
-            </button>
-
-          ))}
-
-        </div>
-
-      </div>
-
-      {/* Connect */}
-      <div className="md:justify-self-end">
-
-        <h3 className="mb-6 text-sm font-bold uppercase tracking-widest text-[var(--text)]">
-          {isRTL ? 'لنتواصل' : "Let's Connect"}
-        </h3>
-
-        <p className="mb-5 max-w-xs text-sm leading-7 text-[var(--text-400)]">
-          {isRTL
-            ? 'مهتم بالتعاون في المشاريع التقنية والفرص المهنية والأكاديمية.'
-            : 'Open to collaboration on technology projects and professional or academic opportunities.'}
-        </p>
-
-        {/* Social Links */}
-        <div className="flex flex-wrap gap-3">
-
-          <a
-            href="https://github.com/zico2m"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            className="group flex h-11 w-11 items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:bg-cyan-500/10 hover:text-cyan-400"
-          >
-            <svg
-              className="h-5 w-5"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016-.01c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.69.8.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
-            </svg>
-          </a>
-
-          <a
-            href="https://linkedin.com/in/zakarya"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            className="group flex h-11 w-11 items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:bg-cyan-500/10 hover:text-cyan-400"
-          >
-            <svg
-              className="h-5 w-5"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.23 0z" />
-            </svg>
-          </a>
-
-          <a
-            href="mailto:zico2001s@yahoo.com"
-            aria-label="Email"
-            className="group flex h-11 w-11 items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-400)] transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:bg-cyan-500/10 hover:text-cyan-400"
-          >
-            <svg
-              className="h-5 w-5"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-              strokeWidth={1.8}
-              aria-hidden="true"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-              />
-            </svg>
-          </a>
-
-        </div>
-
-        {/* Email */}
-        <a
-          href="mailto:zico2001s@yahoo.com"
-          className="mt-5 inline-block text-sm text-[var(--text-400)] transition hover:text-cyan-400"
-          dir="ltr"
-        >
-          zico2001s@yahoo.com
-        </a>
-
-      </div>
-
-    </div>
-
-    {/* Bottom Footer */}
-    <div className="flex flex-col items-center justify-between gap-5 pt-8 text-center sm:flex-row sm:text-start">
-
-      {/* Copyright */}
-      <p className="text-xs text-[var(--text-400)]">
-        © {new Date().getFullYear()} Zakarya Al-Sultan.
-        {' '}
-        {isRTL ? 'جميع الحقوق محفوظة.' : 'All rights reserved.'}
-      </p>
-
-      {/* Back to Top */}
-      <button
-        type="button"
-        onClick={() => scrollToSection('home')}
-        className="group inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/5 px-4 py-2 text-xs font-semibold text-cyan-400 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/50 hover:bg-cyan-500/10"
-      >
-        {isRTL ? 'العودة للأعلى' : 'Back to Top'}
-
-        <svg
-          className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-1"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke="currentColor"
-          strokeWidth={2}
-          aria-hidden="true"
-        >
-          <path
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            d="M5 15l7-7 7 7"
-          />
-        </svg>
-      </button>
-
-    </div>
-
-  </div>
-
-</footer>
+                <button
+                  type="button"
+                  onClick={() => scrollToSection('home')}
+                  className="group inline-flex items-center gap-2 rounded-full border border-sky-500/20 bg-sky-500/5 px-4 py-2 text-xs font-semibold text-sky-400 transition-all duration-300 hover:-translate-y-1 hover:border-sky-400/50 hover:bg-sky-500/10"
+                >
+                  {isRTL ? 'العودة للأعلى' : 'Back to Top'}
+                  <svg
+                    className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-1"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth={2}
+                    aria-hidden="true"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M5 15l7-7 7 7"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </footer>
         </>
       ) : (
-        /* ====================================== */
-        /* CERTIFICATES PAGE                      */
-        /* ====================================== */
-
         <Certificates
           onBack={handleCertificatesBack}
           t={t}
           isRTL={isRTL}
         />
-       )}
+      )}
 
       <ChatWidget lang={lang} />
-
     </div>
   )
 }
-
 
 export default App

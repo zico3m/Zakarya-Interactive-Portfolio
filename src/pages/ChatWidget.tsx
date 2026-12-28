@@ -78,8 +78,8 @@ export default function ChatWidget({ lang }: ChatWidgetProps) {
       ]
     : [
         { icon: '🎓', label: 'What are his GPA and ranking?', question: 'What is Zakarya\'s GPA and class ranking in his IT degree?' },
-        { icon: '🤖', label: 'What is his graduation project?', question: 'What is Zakarya\'s graduation project and what are its main features?' },
         { icon: '📜', label: 'What certifications does he hold?', question: 'What professional certifications has Zakarya earned?' },
+        { icon: '🤖', label: 'Graduation project, features, grade & source', question: "What is Zakarya's graduation project, what are its main features, what grade did he receive, and what is the source of this information?" },
         { icon: '🧭', label: 'What are his career goals?', question: 'What are Zakarya\'s career goals and future plans?' },
         { icon: '📬', label: 'How can I contact him?', question: 'How can I reach Zakarya and view his profiles?' },
       ]
@@ -88,6 +88,28 @@ export default function ChatWidget({ lang }: ChatWidgetProps) {
   /* Auto Scroll to Bottom                  */
   /* ====================================== */
 
+
+  function ChatBubbleIcon({ className = 'h-7 w-7' }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.8}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      {/* Speech bubble */}
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      {/* Three dots inside */}
+      <circle cx="8.5" cy="11.5" r="1" fill="currentColor" stroke="none" />
+      <circle cx="12" cy="11.5" r="1" fill="currentColor" stroke="none" />
+      <circle cx="15.5" cy="11.5" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  )
+}
   useEffect(() => {
     if (isOpen) {
       messagesEndRef.current?.scrollIntoView({
@@ -700,17 +722,17 @@ const handleSend = async (suggestedQuestion?: string) => {
           aria-expanded={isOpen}
           className="relative z-10 flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-lg shadow-cyan-500/30 transition-all duration-300 hover:scale-110 hover:shadow-cyan-500/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400"
         >
-          {/* AI Brain Icon */}
-          <span
-            className={`absolute flex items-center justify-center transition-all duration-300 ${
-              isOpen
-                ? 'rotate-90 scale-0 opacity-0'
-                : 'rotate-0 scale-100 opacity-100'
-            }`}
-            aria-hidden="true"
-          >
-            <AiIcon className="h-7 w-7" />
-          </span>
+        {/* Chat Bubble Icon */}
+<span
+  className={`absolute flex items-center justify-center transition-all duration-300 ${
+    isOpen
+      ? 'rotate-90 scale-0 opacity-0'
+      : 'rotate-0 scale-100 opacity-100'
+  }`}
+  aria-hidden="true"
+>
+  <ChatBubbleIcon className="h-7 w-7" />
+</span>
 
           {/* Close icon */}
           <span

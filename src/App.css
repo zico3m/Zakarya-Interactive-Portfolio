@@ -201,7 +201,125 @@
 
 
 
+/* ============================================ */
+/* GPU Accelerated Animations (Mobile Friendly) */
+/* ============================================ */
 
+.animate-orb,
+.animate-orb-reverse,
+.animate-spin-slow,
+.animate-scroll-hint,
+.animate-fade-up,
+.animate-fade-up-d1,
+.animate-fade-up-d2,
+.animate-fade-up-d3,
+.animate-fade-up-d4,
+.animate-fade-up-d5,
+.animate-fade-up-d6 {
+  will-change: transform, opacity;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* ============================================ */
+/* Hero Orbs — lighter on mobile                */
+/* ============================================ */
+
+.hero-orb {
+  filter: blur(120px);
+  contain: layout paint;
+}
+
+.hero-glow {
+  filter: blur(64px);
+  contain: layout paint;
+}
+
+.dot-float {
+  contain: layout paint;
+}
+
+/* Reduce blur & hide some dots on mobile */
+@media (max-width: 768px) {
+  .hero-orb {
+    filter: blur(60px);
+    opacity: 0.7;
+  }
+
+  .hero-glow {
+    filter: blur(48px);
+  }
+
+  .dot-float:nth-child(n + 4) {
+    display: none;
+  }
+}
+
+/* ============================================ */
+/* Stat Card — interactive cue                  */
+/* ============================================ */
+
+.stat-card {
+  will-change: transform, box-shadow;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Subtle tap feedback on mobile */
+@media (hover: none) {
+  .stat-card:active {
+    transform: scale(0.97);
+  }
+}
+
+/* ============================================ */
+/* Scroll Hint — bounce + pulse                 */
+/* ============================================ */
+
+@keyframes scroll-hint-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+.animate-scroll-hint {
+  animation: scroll-hint-bounce 1.8s ease-in-out infinite;
+}
+
+/* ============================================ */
+/* Cursor pointers for all clickable elements   */
+/* ============================================ */
+
+.stat-card,
+button[type='button'] {
+  cursor: pointer;
+}
+
+/* ============================================ */
+/* Reduced Motion — respect user preference     */
+/* ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-orb,
+  .animate-orb-reverse,
+  .animate-spin-slow,
+  .animate-scroll-hint,
+  .animate-fade-up,
+  .animate-fade-up-d1,
+  .animate-fade-up-d2,
+  .animate-fade-up-d3,
+  .animate-fade-up-d4,
+  .animate-fade-up-d5,
+  .animate-fade-up-d6 {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
 
 
 
