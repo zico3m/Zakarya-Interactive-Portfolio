@@ -70,14 +70,14 @@ export default function ChatWidget({ lang }: ChatWidgetProps) {
 
   const suggestedQuestions = isRTL
     ? [
-        { icon: '🎓', label: 'ما معدله وترتيبه الجامعي؟', question: 'ما هو معدل زكريا التراكمي وترتيبه في بكالوريوس تقنية المعلومات؟' },
+        { icon: '🎓', label: 'من هو زكريا؟', question: 'من هو زكريا اكاديمياوما خلفيتة ؟' },
         { icon: '🤖', label: 'مشروع تخرجه وميزاته', question: 'ما هو مشروع تخرج زكريا، وما أبرز ميزاته، وكم الدرجة التي حصل عليها فيه، وما مصدر هذه المعلومات؟' },
         { icon: '📜', label: 'ما الشهادات المهنية التي يملكها؟', question: 'ما هي الشهادات المهنية والدورات التي حصل عليها زكريا؟' },
         { icon: '🧭', label: 'ما أهدافه المهنية القادمة؟', question: 'ما هي أهداف زكريا المهنية وطموحاته المستقبلية؟' },
         { icon: '📬', label: 'كيف يمكن التواصل معه؟', question: 'كيف يمكن التواصل مع زكريا والاطلاع على حساباته؟' },
       ]
     : [
-        { icon: '🎓', label: 'What are his GPA and ranking?', question: 'What is Zakarya\'s GPA and class ranking in his IT degree?' },
+        { icon: '🎓', label: 'Who is Zakarya?', question: 'Who is Zakarya academia and waht is his background?' },
         { icon: '📜', label: 'What certifications does he hold?', question: 'What professional certifications has Zakarya earned?' },
         { icon: '🤖', label: 'Graduation project, features, grade & source', question: "What is Zakarya's graduation project, what are its main features, what grade did he receive, and what is the source of this information?" },
         { icon: '🧭', label: 'What are his career goals?', question: 'What are Zakarya\'s career goals and future plans?' },
