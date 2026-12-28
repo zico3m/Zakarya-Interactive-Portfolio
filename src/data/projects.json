@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "slug": "nabaa",
+    "titleEn": "Nabaa | AI-Powered News Platform",
+    "titleAr": "نبأ | منصة إخبارية مدعومة بالذكاء الاصطناعي",
+    "descriptionEn": "An AI-supported news application developed as a graduation project, integrating software development and artificial intelligence technologies to enhance how users access and interact with news content.",
+    "descriptionAr": "تطبيق إخباري مدعوم بالذكاء الاصطناعي، تم تطويره كمشروع تخرج، ويجمع بين تطوير البرمجيات وتقنيات الذكاء الاصطناعي لتحسين طريقة وصول المستخدمين إلى الأخبار والتفاعل معها.",
+    "categoryEn": "Software Development & AI",
+    "categoryAr": "تطوير البرمجيات والذكاء الاصطناعي",
+    "image": "/projects/nabaa/cover.jpg",
+    "technologies": [
+      "Flutter",
+      "Dart",
+      "Supabase",
+      "NLP"
+    ]
+  }
+]

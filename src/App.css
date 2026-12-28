@@ -1,0 +1,419 @@
+/* ========== Main Layout ========== */
+
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&display=swap');
+
+.font-arabic { font-family: 'IBM Plex Sans Arabic', 'Cairo', ui-sans-serif, system-ui; }
+
+@keyframes caret { 50% { opacity: 0 } }
+.caret { animation: caret 0.9s steps(1) infinite; }
+
+@keyframes burstPulse {
+  0%, 100% { opacity: 0.15; transform: translateX(-50%) scaleY(0.7); }
+  50%      { opacity: 0.9;  transform: translateX(-50%) scaleY(1.15); }
+}
+.burst-line {
+  position: absolute; left: 50%; top: 5%;
+  height: 13%; width: 3px; border-radius: 99px;
+  transform: translateX(-50%);
+  animation: burstPulse 2.6s ease-in-out infinite;
+}
+.burst-wrap { animation: spin 60s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg) } }
+
+@keyframes floaty { 50% { transform: translateY(-8px) } }
+.floaty { animation: floaty 3s ease-in-out infinite; }
+
+.scroll-progress {
+  position: fixed;
+  inset-inline-start: 0;
+  top: 0;
+  z-index: 100;
+  height: 3px;
+  background: linear-gradient(90deg, #06b6d4, #3b82f6); /* ← لونك الأصلي cyan/blue */
+}
+/* ============ Chat Widget Animations ============ */
+
+@keyframes chat-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-chat-in {
+  animation: chat-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transform-origin: bottom right;
+}
+
+[dir="rtl"] .animate-chat-in {
+  transform-origin: bottom left;
+}
+
+@keyframes msg-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-msg-in {
+  animation: msg-in 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes typing-dot {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+.animate-typing-dot {
+  animation: typing-dot 1.4s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-chat-in,
+  .animate-msg-in,
+  .animate-typing-dot,
+  .animate-pulse-ring {
+    animation: none !important;
+  }
+}
+
+/* ============ Chat Widget Animations ============ */
+
+@keyframes chat-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-chat-in {
+  animation: chat-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transform-origin: bottom right;
+}
+
+[dir="rtl"] .animate-chat-in {
+  transform-origin: bottom left;
+}
+
+/* ============ Message Entrance ============ */
+
+@keyframes msg-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-msg-in {
+  animation: msg-in 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ============ Typing Dots ============ */
+
+@keyframes typing-dot {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+.animate-typing-dot {
+  animation: typing-dot 1.4s ease-in-out infinite;
+}
+
+/* ============ Pulse Ring (Floating Button) ============ */
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* ============ Reduced Motion ============ */
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-chat-in,
+  .animate-msg-in,
+  .animate-typing-dot,
+  .animate-pulse-ring {
+    animation: none !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+#root {
+  min-height: 100vh;
+}
+
+/* ========== Dark Theme ========== */
+
+:root {
+  --bg: #020617;
+  --bg-glass: rgba(2, 6, 23, 0.85);
+
+  --bg-card: rgba(255, 255, 255, 0.03);
+  --bg-card-hover: rgba(255, 255, 255, 0.06);
+
+  --text: #ffffff;
+  --text-200: #e2e8f0;
+  --text-300: #cbd5e1;
+  --text-400: #94a3b8;
+
+  --border-subtle: rgba(148, 163, 184, 0.15);
+  --border-600: #475569;
+}
+
+/* ========== Light Theme ========== */
+
+.theme-light {
+  --bg: #f8fafc;
+  --bg-glass: rgba(248, 250, 252, 0.85);
+
+  --bg-card: rgba(15, 23, 42, 0.03);
+  --bg-card-hover: rgba(15, 23, 42, 0.06);
+
+  --text: #0f172a;
+  --text-200: #334155;
+  --text-300: #475569;
+  --text-400: #64748b;
+
+  --border-subtle: rgba(15, 23, 42, 0.12);
+  --border-600: #cbd5e1;
+}
+
+/* ========== Fade Up Animation ========== */
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.8s ease-out both;
+}
+
+.animate-fade-up-d1 {
+  animation: fade-up 0.8s ease-out 0.2s both;
+}
+
+.animate-fade-up-d2 {
+  animation: fade-up 0.8s ease-out 0.35s both;
+}
+
+.animate-fade-up-d3 {
+  animation: fade-up 0.8s ease-out 0.5s both;
+}
+
+.animate-fade-up-d4 {
+  animation: fade-up 0.8s ease-out 0.65s both;
+}
+
+.animate-fade-up-d5 {
+  animation: fade-up 0.8s ease-out 0.8s both;
+}
+
+.animate-fade-up-d6 {
+  animation: fade-up 0.8s ease-out 0.95s both;
+}
+
+/* ========== Gradient Animation ========== */
+
+@keyframes gradient-move {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-move 5s ease infinite;
+}
+
+/* ========== Orb Animation ========== */
+
+@keyframes orb-float {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(25px, -25px);
+  }
+}
+
+.animate-orb {
+  animation: orb-float 8s ease-in-out infinite;
+}
+
+.animate-orb-reverse {
+  animation: orb-float 10s ease-in-out infinite reverse;
+}
+
+/* ========== Accessibility ========== */
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-up-d1,
+  .animate-fade-up-d2,
+  .animate-fade-up-d3,
+  .animate-fade-up-d4,
+  .animate-fade-up-d5,
+  .animate-fade-up-d6,
+  .animate-gradient,
+  .animate-orb,
+  .animate-orb-reverse {
+    animation: none;
+  }
+}
+
+/* ============ Slow Spin (for image rings) ============ */
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 25s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-spin-slow {
+    animation: none;
+  }
+}
+
+/* ============ Scroll Progress Bar ============ */
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #22d3ee, #6366f1, #a855f7, #22d3ee);
+  background-size: 200% 100%;
+  animation: gradient-progress 3s linear infinite;
+  z-index: 60;
+  transition: width 0.15s ease-out;
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.55);
+  border-radius: 0 9999px 9999px 0;
+}
+
+@keyframes gradient-progress {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* ============ Scroll Hint ============ */
+
+@keyframes scroll-hint {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+
+.animate-scroll-hint {
+  animation: scroll-hint 1.8s ease-in-out infinite;
+}
+
+/* ============ Slow Spin (for image rings) ============ */
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 25s linear infinite;
+}
+
+/* ============ Reduced Motion ============ */
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-progress,
+  .animate-scroll-hint,
+  .animate-spin-slow {
+    animation: none;
+  }
+  .scroll-progress {
+    background: #22d3ee;
+  }
+}

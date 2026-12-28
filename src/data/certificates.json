@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "category": "academic",
+    "titleEn": "Bachelor's Degree Certificate",
+    "titleAr": "شهادة البكالوريوس",
+    "issuerEn": "University of Science and Technology",
+    "issuerAr": "جامعة العلوم والتكنولوجيا",
+    "date": "2026",
+    "hasDualLanguage": true,
+    "linkEn": "/documents/academic/bachelor_en.pdf",
+    "linkAr": "/documents/academic/bachelor_ar.pdf",
+    "image": "/images/certificates/Graduation-Certificate.png"
+
+  },
+  {
+    "id": 2,
+    "category": "academic",
+    "titleEn": "Official Academic Transcript",
+    "titleAr": "السجل الأكاديمي الرسمي",
+    "issuerEn": "University of Science and Technology",
+    "issuerAr": "جامعة العلوم والتكنولوجيا",
+    "date": "2026",
+    "hasDualLanguage": true,
+    "linkEn": "/documents/academic/transcript_en.pdf",
+    "linkAr": "/documents/academic/transcript_ar.pdf",
+    "image": "/images/certificates/Student-Academic-Record.png"
+
+  },
+  {
+    "id": 3,
+    "category": "professional",
+    "titleEn": "Communication Skills",
+    "titleAr": "مهارات الاتصال",
+    "issuerEn": "Consultation & Development Center - University of Science and Technology",
+    "issuerAr": "مركز الاستشارات والتنمية - جامعة العلوم والتكنولوجيا",
+    "date": "2026",
+    "hasDualLanguage": false,
+    "link": "/documents/professional/communication.pdf",
+    "image": "/images/certificates/Communication.png"
+  },
+  {
+    "id": 4,
+    "category": "professional",
+    "titleEn": "Critical Thinking",
+    "titleAr": "التفكير الناقد",
+    "issuerEn": "Consultation & Development Center - University of Science and Technology",
+    "issuerAr": "مركز الاستشارات والتنمية - جامعة العلوم والتكنولوجيا",
+    "date": "2026",
+    "hasDualLanguage": false,
+    "link": "/documents/professional/critical-thinking.pdf",
+    "image": "/images/certificates/Critical-thinking.png"
+  },
+  {
+    "id": 5,
+    "category": "professional",
+    "titleEn": "Leadership Skills Development",
+    "titleAr": "تنمية المهارات القيادية",
+    "issuerEn": "Consultation & Development Center - University of Science and Technology",
+    "issuerAr": "مركز الاستشارات والتنمية - جامعة العلوم والتكنولوجيا",
+    "date": "2026",
+    "hasDualLanguage": false,
+    "link": "/documents/professional/leadership.pdf",
+    "image": "/images/certificates/Leadership.png"
+  },
+  {
+    "id": 6,
+    "category": "training",
+    "titleEn": "International Computer Driving License (ICDL)",
+    "titleAr": "الرخصة الدولية لقيادة الحاسوب (ICDL)",
+    "issuerEn": "Consultation & Development Center - University of Science and Technology",
+    "issuerAr": "مركز الاستشارات والتنمية - جامعة العلوم والتكنولوجيا",
+    "date": "2026",
+    "hasDualLanguage": false,
+    "link": "/documents/training/icdl.pdf",
+    "image": "/images/certificates/ICDL.png"
+  },
+  {
+    "id": 7,
+    "category": "training",
+    "titleEn": "Data Analysis with Python",
+    "titleAr": "تحليل البيانات باستخدام بايثون",
+    "issuerEn": "Cognitive Class - IBM Developer Skills Network",
+    "issuerAr": "كوجنيتيف كلاس - شبكة مطوري IBM",
+    "date": "2025",
+    "hasDualLanguage": false,
+    "link": "/documents/training/data-analysis-python.pdf",
+    "image": "/images/certificates/data_analy.png"
+  },
+  {
+  "id": 8,
+  "category": "training",
+  "titleEn": "Big Data 101",
+  "titleAr": "مقدمة في البيانات الضخمة",
+  "issuerEn": "Cognitive Class - IBM Developer Skills Network",
+  "issuerAr": "كوجنيتيف كلاس - شبكة مطوري IBM",
+  "date": "2026",
+  "hasDualLanguage": false,
+  "link": "/documents/training/big-data.pdf",
+  "image": "/images/certificates/big-data.png"
+},
+  {
+    "id": 9,
+    "category": "training",
+    "titleEn": "Deep Learning Fundamentals",
+    "titleAr": "أساسيات التعلم العميق",
+    "issuerEn": "Cognitive Class - IBM Developer Skills Network",
+    "issuerAr": "كوجنيتيف كلاس - شبكة مطوري IBM",
+    "date": "2025",
+    "hasDualLanguage": false,
+    "link": "/documents/training/deep-learning-fundamentals.pdf",
+  "image": "/images/certificates/deep-learning-fund.png"
+
+
+  },
+  {
+    "id": 10,
+    "category": "training",
+    "titleEn": "Deep Learning with TensorFlow",
+    "titleAr": "التعلم العميق باستخدام TensorFlow",
+    "issuerEn": "Cognitive Class - IBM Developer Skills Network",
+    "issuerAr": "كوجنيتيف كلاس - شبكة مطوري IBM",
+    "date": "2026",
+    "hasDualLanguage": false,
+    "link": "/documents/training/deep-learning-tensorflow.pdf",
+  "image": "/images/certificates/deep-learning-tens.png"
+
+  },
+  {
+    "id": 11,
+    "category": "training",
+    "titleEn": "Beginner Diploma in English Language",
+    "titleAr": "الدبلوم المبتدئ في اللغة الإنجليزية",
+    "issuerEn": "Consultation & Development Center - University of Science and Technology",
+    "issuerAr": "مركز الاستشارات والتنمية - جامعة العلوم والتكنولوجيا",
+    "date": "2026",
+    "hasDualLanguage": false,
+    "link": "/documents/training/english-diploma.pdf",
+    "image": "/images/certificates/english.png"
+    
+  }
+]
