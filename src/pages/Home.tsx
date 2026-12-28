@@ -186,7 +186,7 @@ function App() {
         label: 'نظم المعلومات',
       },
       {
-        value: '3',
+        value: '5',
         suffix: '',
         label: 'مشاريع تقنية',
       },
@@ -208,7 +208,7 @@ function App() {
         label: 'Information Systems',
       },
       {
-        value: '3',
+        value: '5',
         suffix: '',
         label: 'Technical Projects',
       },
