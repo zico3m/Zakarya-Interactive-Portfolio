@@ -15,7 +15,8 @@ export const projectsData = [
     categoryEn: "Software Development & Artificial Intelligence",
     categoryAr: "تطوير البرمجيات والذكاء الاصطناعي",
 
-    image: "/images/image.jpg",
+    image: "public/projects/nabaa/starting.jpg",
+    
 
     technologies: [
       "Flutter",
@@ -123,10 +124,10 @@ featured: false
   descriptionAr:
     "موقع شخصي تفاعلي ثنائي اللغة تم تطويره باستخدام React وTypeScript لعرض المؤهلات الأكاديمية والمهارات التقنية والمشاريع والشهادات. يتميز بتصميم متجاوب يدعم العربية والإنجليزية والوضعين الفاتح والداكن، مع عرض تفاعلي لتفاصيل المشاريع ودمج مساعد ذكي يتيح للزوار طرح الأسئلة حول زكريا وخلفيته الأكاديمية ومشاريعه.",
 
-  categoryEn: "Web Development & Interactive Portfolio",
+  categoryEn: "Web Development",
   categoryAr: "تطوير الويب والمواقع التفاعلية",
 
-  image: "/projects/portfolio.jpg",
+  image: "/projects/profail.png",
 
   technologies: [
     "React",
@@ -161,7 +162,7 @@ featured: false
   categoryEn: "Artificial Intelligence & RAG Systems",
   categoryAr: "الذكاء الاصطناعي وأنظمة الاسترجاع المعزز بالتوليد",
 
-  image: "/projects/ai-assistant.jpg",
+  image: "/projects/zico_assistent.jpeg",
 
   technologies: [
     "Python",
