@@ -15,7 +15,7 @@ export const projectsData = [
     categoryEn: "Software Development & Artificial Intelligence",
     categoryAr: "تطوير البرمجيات والذكاء الاصطناعي",
 
-    image: "public/projects/nabaa/starting.jpg",
+    image: "projects/nabaa/starting.jpg",
     
 
     technologies: [
@@ -54,7 +54,7 @@ export const projectsData = [
   categoryEn: "Natural Language Processing",
   categoryAr: "معالجة اللغة الطبيعية",
 
-  image: "/public/projects/nabaa/arabic-news.jpg",
+  image: "/projects/nabaa/arabic-news.jpg",
 
   technologies: [
     "Python",
@@ -91,7 +91,7 @@ export const projectsData = [
   categoryEn: "Natural Language Processing & Data Analytics",
   categoryAr: "معالجة اللغة الطبيعية وتحليل البيانات",
 
-  image: "public/projects/comments-classification.jpg",
+  image: "/projects/comments-classification.jpg",
 
   technologies: [
     "Python",

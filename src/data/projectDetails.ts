@@ -7,12 +7,12 @@ export const projectDetails: Record<string, ProjectDetails> = {
   'nabaa-ai-news': {
     graduationProject: true,
     gallery: [
-      'public/projects/nabaa/caht.jpg',
-      'public/projects/nabaa/ditels.jpg',
-      'public/projects/nabaa/interest.jpg',
-      'public/projects/nabaa/profail.jpg',
-      'public/projects/nabaa/weather.jpg',
-      'public/projects/nabaa/artical.jpg',
+      'projects/nabaa/caht.jpg',
+      'projects/nabaa/ditels.jpg',
+      'projects/nabaa/interest.jpg',
+      'projects/nabaa/profail.jpg',
+      'projects/nabaa/weather.jpg',
+      'projects/nabaa/artical.jpg',
 
     ],
   },
