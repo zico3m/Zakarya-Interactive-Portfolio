@@ -70,18 +70,18 @@ export default function ChatWidget({ lang }: ChatWidgetProps) {
 
   const suggestedQuestions = isRTL
     ? [
-        { icon: '✨', label: 'ما الذي يميز زكريا؟', question: 'ما الذي يميز زكريا كخريج تقنية معلومات؟' },
-        { icon: '🤖', label: 'اخبرني عن مشروع التخرج»؟', question: 'اخبرني عن مشروع تخرج زكريا ,وماهي التقنيات التي استخدمها في مشروع التخرج وكم حصل عليه درجات؟' },
-        { icon: '🚀', label: 'ماذا بنى حتى الآن؟', question: 'ما المشاريع التي طورها زكريا؟' },
-        { icon: '🛠️', label: 'ما التقنيات التي يتقنها؟', question: 'ما المهارات التقنية التي يمتلكها زكريا؟' },
-        { icon: '🎯', label: 'بماذا يهتم زكريا؟', question: 'بماذا يهتم زكريا؟' },
+        { icon: '🎓', label: 'ما معدله وترتيبه الجامعي؟', question: 'ما هو معدل زكريا التراكمي وترتيبه في بكالوريوس تقنية المعلومات؟' },
+        { icon: '📜', label: 'ما الشهادات المهنية التي يملكها؟', question: 'ما هي الشهادات المهنية والدورات التي حصل عليها زكريا؟' },
+        { icon: '🤖', label: 'مشروع تخرجه وميزاته ودرجته ومصدره', question: 'ما هو مشروع تخرج زكريا، وما أبرز ميزاته، وكم الدرجة التي حصل عليها فيه، وما مصدر هذه المعلومات؟' },
+        { icon: '🧭', label: 'ما أهدافه المهنية القادمة؟', question: 'ما هي أهداف زكريا المهنية وطموحاته المستقبلية؟' },
+        { icon: '📬', label: 'كيف يمكن التواصل معه؟', question: 'كيف يمكن التواصل مع زكريا والاطلاع على حساباته؟' },
       ]
     : [
-        { icon: '✨', label: 'What sets Zakarya apart?', question: 'What sets Zakarya apart?' },
-        { icon: '🤖', label: 'How did he put AI to work in Nabaa?', question: 'How did Zakarya use AI in the Nabaa project?' },
-        { icon: '🚀', label: 'What has he built so far?', question: 'What projects has Zakarya developed?' },
-        { icon: '🛠️', label: "What's in his tech toolkit?", question: 'What technical skills does Zakarya have?' },
-        { icon: '🎯', label: 'What is Zakarya interested in?', question: 'What is Zakarya interested in?' },
+        { icon: '🎓', label: 'What are his GPA and ranking?', question: 'What is Zakarya\'s GPA and class ranking in his IT degree?' },
+        { icon: '📜', label: 'What certifications does he hold?', question: 'What professional certifications has Zakarya earned?' },
+       { icon: '🤖', label: 'Graduation project, features, grade & source', question: "What is Zakarya's graduation project, what are its main features, what grade did he receive, and what is the source of this information?" },
+        { icon: '🧭', label: 'What are his career goals?', question: 'What are Zakarya\'s career goals and future plans?' },
+        { icon: '📬', label: 'How can I contact him?', question: 'How can I reach Zakarya and view his profiles?' },
       ]
 
   /* ====================================== */
