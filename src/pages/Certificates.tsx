@@ -26,11 +26,20 @@ interface Certificate {
 
 export default function Certificates({ t, isRTL }: CertificatesProps) {
   const [activeFilter, setActiveFilter] = useState('all')
+  
   const [certificates, setCertificates] = useState<Certificate[]>([])
   const [selectedCertificate, setSelectedCertificate] =
   useState<Certificate | null>(null)
   const [selectedLanguage, setSelectedLanguage] =
   useState<'en' | 'ar'>('en')
+  // Reset scroll position when opening Certificates page
+useEffect(() => {
+  window.scrollTo({
+    top: 0,
+    left: 0,
+    behavior: 'instant',
+  })
+}, [])
   const cp = t.certificatesPage
   
 const handleViewCertificate = (
