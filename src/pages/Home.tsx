@@ -503,7 +503,7 @@ function App() {
                 {/* Social Links */}
                 <div className="animate-fade-up-d4 mt-10 flex items-center gap-3">
                   <a
-                    href="https://github.com/zico2m"
+                    href="https://github.com/zico3m"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="GitHub"
@@ -519,7 +519,7 @@ function App() {
                   </a>
 
                   <a
-                    href="https://linkedin.com/in/zakarya"
+                    href="https://www.linkedin.com/in/zakarya-al-sultan-2847382a5?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="LinkedIn"
@@ -832,7 +832,7 @@ function App() {
                     </a>
 
                     <a
-                      href="https://github.com/zico2m"
+                      href="https://github.com/zico3m"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] px-7 py-3.5 font-semibold text-[var(--text-300)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-400 hover:bg-sky-500/5 hover:text-sky-400"
@@ -849,7 +849,7 @@ function App() {
                     </a>
 
                     <a
-                      href="https://linkedin.com/in/zakarya"
+                      href="https://https://www.linkedin.com/in/zakarya-al-sultan-2847382a5?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-glass)] px-7 py-3.5 font-semibold text-[var(--text-300)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-400 hover:bg-sky-500/5 hover:text-sky-400"
@@ -971,7 +971,7 @@ function App() {
                   {/* Social Links */}
                   <div className="flex flex-wrap gap-3">
                     <a
-                      href="https://github.com/zico2m"
+                      href="https://github.com/zico3m"
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="GitHub"
@@ -988,7 +988,7 @@ function App() {
                     </a>
 
                     <a
-                      href="https://linkedin.com/in/zakarya"
+                      href="https://www.linkedin.com/in/zakarya-al-sultan-2847382a5?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="LinkedIn"
