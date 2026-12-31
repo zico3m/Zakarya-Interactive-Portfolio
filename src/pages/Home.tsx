@@ -451,12 +451,13 @@ function App() {
                 </p>
 
                 {/* Name */}
-                <h1 className="animate-fade-up-d1 mb-5 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
-                  Zakarya{' '}
-                  <span className="animate-gradient bg-gradient-to-r from-sky-400 via-blue-500 to-indigo-500 bg-clip-text text-transparent">
-                    Al-Sultan
-                  </span>
-                </h1>
+                {/* Name */}
+<h1 className="animate-fade-up-d1 mb-5 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
+  {isRTL ? 'زكريا' : 'Zakarya'}{' '}
+  <span className="animate-gradient bg-gradient-to-r from-sky-400 via-blue-500 to-indigo-500 bg-clip-text text-transparent">
+    {isRTL ? 'السلطان' : 'Al-Sultan'}
+  </span>
+</h1>
 
                 {/* Description */}
                 <p className="animate-fade-up-d2 mb-8 max-w-xl text-base leading-8 text-[var(--text-400)] md:text-lg">

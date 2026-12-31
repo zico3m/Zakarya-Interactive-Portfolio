@@ -14,8 +14,7 @@ export const translations = {
     helloIm: "Hello, I'm",
 
     description:
-      'Information Technology graduate with a strong interest in software development, artificial intelligence, and data analytics. Experienced in building practical applications that integrate AI technologies, including natural language processing and intelligent information systems. Passionate about designing technology-driven solutions that address real-world challenges.',
-
+      'Software developer with a background in Information Technology and systems analysis, focused on web and mobile development, artificial intelligence, data analytics and automation. I have built AI-powered applications, developed Arabic NLP models and deployed an intelligent assistant for my portfolio. I am interested in connecting technology with business needs, improving processes, and intelligent information systems that support data-driven decision-making',
     viewWork: 'View My Work',
     downloadCV: 'Download CV',
 
@@ -30,44 +29,42 @@ export const translations = {
     // =========================
     // About Page
     // =========================
+aboutPage: {
+  title: 'About Me',
 
-    aboutPage: {
-      title: 'About Me',
+  whoIAmTitle: 'Who I Am',
+  whoIAmSubtitle: 'Software Developer | AI & Data Enthusiast',
 
-      whoIAmTitle: 'Who I Am',
-      whoIAmSubtitle: 'IT Graduate & Tech Enthusiast',
+  whoIAmText1:
+    "I'm Zakarya Sultan Othman Hasan Al-Kadahi, an Information Technology graduate from the University of Science and Technology in Yemen. My academic background has provided me with a foundation in software development, systems analysis, databases, and information systems, shaping my interest in understanding how technology can solve practical problems and support organizational needs.",
 
-      whoIAmText1:
-        "I'm Zakarya Sultan Othman Hasan Al-Kadahi, an Information Technology graduate from the University of Science and Technology in Yemen.",
+  whoIAmText2:
+    "My technical interests span web and mobile application development, artificial intelligence, machine learning, natural language processing, data analytics, and workflow automation. I enjoy working across these areas, from analyzing requirements and designing systems to developing applications, integrating intelligent technologies, and turning ideas into functional solutions.",
 
-      whoIAmText2:
-        "My interests lie in software development, artificial intelligence, data analytics, and information systems. I enjoy exploring how different technologies can be integrated to build practical solutions and address real-world problems.",
+  whoIAmText3:
+    "Through academic and independent projects, I have gained hands-on experience building software and AI-powered solutions. My work includes leading the technical implementation of Nabaa, an AI-powered Arabic journalism platform, developing Arabic news classification and sentiment analysis models, and building and deploying a personal portfolio with an AI-powered assistant. These experiences have strengthened my problem-solving abilities, technical adaptability, and understanding of how different technologies work together.",
 
-      whoIAmText3:
-        "Through my academic projects, I have gained hands-on experience in application development and integrating AI technologies into software systems.",
+  whoIAmQuote:
+    "I believe the real value of technology lies not only in building applications, but in understanding problems, connecting people, processes, and data, and designing intelligent systems that improve efficiency and support informed, data-driven decision-making.",
 
-      whoIAmQuote:
-        "I am particularly fascinated by the intersection of technology and business—specifically, how information systems connect people, processes, and data to improve organizational operations and support strategic, AI-driven decision-making.",
+  careerTitle: 'My Career Direction',
 
-      careerTitle: 'My Career Direction',
+  career1Title: 'Continuous Learning & Technical Growth',
+  career1Text:
+    "I am committed to continuously strengthening my skills in software engineering, artificial intelligence, data analytics, and automation. I aim to deepen my understanding of system design, modern development practices, and emerging technologies through practical projects, experimentation, and continuous improvement.",
 
-      career1Title: 'Continuous Growth',
-      career1Text:
-        "My goal is to continue developing my technical and analytical skills while expanding my understanding of business and organizational information systems.",
+  career2Title: 'Graduate Studies & Research Interests',
+  career2Text:
+    "I aspire to pursue a master's degree in Management Information Systems (MIS), focusing on the intersection of technology, business, and organizational decision-making. My academic interests include intelligent information systems, AI-driven decision support, business analytics, digital transformation, and the integration of emerging technologies into organizational processes.",
 
-      career2Title: 'Graduate Studies (MIS)',
-      career2Text:
-        "I am interested in pursuing graduate studies in Management Information Systems (MIS), with a particular focus on the integration of artificial intelligence, data analytics, and information systems in business environments.",
+  career3Title: 'Long-Term Professional Vision',
+  career3Text:
+    "My long-term ambition is to grow into roles that combine technical expertise with strategic thinking, particularly in IT consulting, solutions architecture, intelligent systems development, and technology project management. I aim to contribute to designing and implementing technology-driven solutions that address organizational challenges, optimize operations, and enable better decisions.",
 
-      career3Title: 'Long-term Aspiration',
-      career3Text:
-        "I aspire to work in areas such as IT consulting, solutions architecture, and technology project management, where I can combine technical knowledge with business understanding.",
-
-      career4Title: 'Practical Excellence',
-      career4Text:
-        "I also want to maintain and strengthen my practical development skills, allowing me to deeply understand how technical solutions are designed, developed, and implemented.",
-    },
-
+  career4Title: 'Practical Development & Innovation',
+  career4Text:
+    "Alongside my academic and professional ambitions, I intend to remain actively involved in software development and applied AI. I want to continue building web and mobile applications, developing intelligent models, exploring automation, and creating end-to-end solutions. Maintaining strong practical skills is essential to my goal of connecting technical implementation with systems thinking and business needs.",
+},
     // =========================
     // Projects Page & Modal
     // =========================
@@ -502,7 +499,7 @@ export const translations = {
     helloIm: 'مرحباً، أنا',
 
     description:
-      'خرّيج تقنية معلومات متخصص في التطبيق العملي للذكاء الاصطناعي، وتحليل البيانات، وتطوير البرمجيات. خبرة عملية في بناء التطبيقات الذكية، وتطوير نماذج معالجة اللغة الطبيعية، ودمج تقنيات الذكاء الاصطناعي في نظم المعلومات. أسعى لتطوير خبراتي في نظم المعلومات الذكية، وتحليلات الأعمال، ودعم القرار المدعوم بالذكاء الاصطناعي.',
+      'مطوّر برمجيات بخلفية في تقنية المعلومات وتحليل الأنظمة، أركز على تطوير تطبيقات الويب والجوال، والذكاء الاصطناعي، وتحليل البيانات، والأتمتة. بنيتُ تطبيقات مدعومة بالذكاء الاصطناعي، وطوّرتُ نماذج لمعالجة اللغة العربية، ونشرتُ مساعدًا ذكيًا لملف أعمالي. أهتم بربط التقنية باحتياجات الأعمال، وتحسين العمليات، ونظم المعلومات الذكية الداعمة لاتخاذ القرار المبني على البيانات',
 
     viewWork: 'شاهد أعمالي',
     downloadCV: 'تحميل السيرة الذاتية',
@@ -520,42 +517,41 @@ export const translations = {
     // =========================
 
     aboutPage: {
-      title: 'عني',
+  title: 'عني',
 
-      whoIAmTitle: 'من أنا',
-      whoIAmSubtitle: 'خرّيج تقنية معلومات وشغوف بالتكنولوجيا',
+  whoIAmTitle: 'من أنا',
+  whoIAmSubtitle: 'مطور برمجيات | مهتم بالذكاء الاصطناعي وتحليل البيانات',
 
-      whoIAmText1:
-        'أنا زكريا السلطان عثمان حسن الكدهي، خرّيج تقنية معلومات من جامعة العلوم والتكنولوجيا في اليمن.',
+  whoIAmText1:
+    'أنا زكريا السلطان عثمان حسن الكدهي، خريج تقنية معلومات من جامعة العلوم والتكنولوجيا في اليمن. منحتني خلفيتي الأكاديمية أساسًا معرفيًا في تطوير البرمجيات، وتحليل الأنظمة، وقواعد البيانات، ونظم المعلومات، وأسهمت في تشكيل اهتمامي بفهم كيفية توظيف التكنولوجيا لمعالجة المشكلات العملية وتلبية احتياجات المؤسسات.',
 
-      whoIAmText2:
-        'تكمُن اهتماماتي في تطوير البرمجيات، والذكاء الاصطناعي، وتحليل البيانات، ونظم المعلومات. أستمتع باستكشاف كيفية دمج التقنيات المختلفة لبناء حلول عملية ومعالجة مشاكل العالم الحقيقي.',
+  whoIAmText2:
+    'تشمل اهتماماتي التقنية تطوير تطبيقات الويب والهواتف الذكية، والذكاء الاصطناعي، وتعلم الآلة، ومعالجة اللغات الطبيعية، وتحليل البيانات، وأتمتة العمليات. أستمتع بالعمل في هذه المجالات، بدءًا من تحليل المتطلبات وتصميم الأنظمة، وصولًا إلى تطوير التطبيقات ودمج التقنيات الذكية وتحويل الأفكار إلى حلول عملية قابلة للتطبيق.',
 
-      whoIAmText3:
-        'من خلال مشاريعي الأكاديمية، اكتسبت خبرة عملية في تطوير التطبيقات ودمج تقنيات الذكاء الاصطناعي في أنظمة البرمجيات.',
+  whoIAmText3:
+    'من خلال مشاريعي الأكاديمية والمستقلة، اكتسبت خبرة تطبيقية في تطوير البرمجيات وبناء الحلول المدعومة بالذكاء الاصطناعي. تشمل أعمالي قيادة الجانب التقني في تطوير «نبأ»، وهي منصة صحفية عربية مدعومة بالذكاء الاصطناعي، وتطوير نماذج لتصنيف الأخبار العربية وتحليل المشاعر، بالإضافة إلى بناء ونشر موقعي الشخصي التفاعلي المزود بمساعد ذكي. وقد عززت هذه التجارب قدراتي في حل المشكلات، والتكيف مع التقنيات المختلفة، وفهم كيفية تكاملها لبناء أنظمة متكاملة.',
 
-      whoIAmQuote:
-        'أنا مفتون بشكل خاص بالتقاطع بين التكنولوجيا والأعمال—تحديداً، كيف تربط نظم المعلومات بين الأشخاص والعمليات والبيانات لتحسين العمليات التنظيمية ودعم اتخاذ القرار الاستراتيجي المدعوم بالذكاء الاصطناعي.',
+  whoIAmQuote:
+    'أؤمن بأن القيمة الحقيقية للتكنولوجيا لا تكمن في بناء التطبيقات فحسب، بل في فهم المشكلات، والربط بين الأفراد والعمليات والبيانات، وتصميم أنظمة ذكية تسهم في تحسين الكفاءة ودعم اتخاذ قرارات مدروسة قائمة على البيانات.',
 
-      careerTitle: 'اتجاهي المهني',
+  careerTitle: 'توجهي الأكاديمي والمهني',
 
-      career1Title: 'النمو المستمر',
-      career1Text:
-        'هدفي هو مواصلة تطوير مهاراتي التقنية والتحليلية مع توسيع فهمي لأنظمة المعلومات التجارية والتنظيمية.',
+  career1Title: 'التعلم المستمر والتطور التقني',
+  career1Text:
+    'أسعى باستمرار إلى تطوير مهاراتي في هندسة البرمجيات، والذكاء الاصطناعي، وتحليل البيانات، والأتمتة، مع تعميق معرفتي بتصميم الأنظمة وممارسات التطوير الحديثة والتقنيات الناشئة. وأعتمد في ذلك على التعلم التطبيقي، وتنفيذ المشاريع، والتجربة، والتحسين المستمر.',
 
-      career2Title: 'الدراسات العليا (نظم المعلومات الإدارية)',
-      career2Text:
-        'أهتم بمتابعة الدراسات العليا في نظم المعلومات الإدارية (MIS)، مع تركيز خاص على دمج الذكاء الاصطناعي وتحليل البيانات ونظم المعلومات في بيئات الأعمال.',
+  career2Title: 'الدراسات العليا والاهتمامات البحثية',
+  career2Text:
+    'أطمح إلى متابعة دراسة الماجستير في نظم المعلومات الإدارية (MIS)، مع التركيز على العلاقة بين التكنولوجيا والأعمال وصناعة القرار داخل المؤسسات. وتشمل اهتماماتي الأكاديمية والبحثية نظم المعلومات الذكية، وأنظمة دعم القرار المعتمدة على الذكاء الاصطناعي، وتحليلات الأعمال، والتحول الرقمي، وتوظيف التقنيات الحديثة في تحسين العمليات المؤسسية.',
 
-      career3Title: 'التطلعات طويلة المدى',
-      career3Text:
-        'أتطلع للعمل في مجالات مثل استشارات تكنولوجيا المعلومات، وهندسة الحلول، وإدارة مشاريع التكنولوجيا، حيث يمكنني الجمع بين المعرفة التقنية والفهم التجاري.',
+  career3Title: 'الرؤية المهنية طويلة المدى',
+  career3Text:
+    'أطمح على المدى البعيد إلى بناء مسار مهني يجمع بين الخبرة التقنية والتفكير الاستراتيجي، خاصة في مجالات الاستشارات التقنية، وهندسة الحلول، وتطوير الأنظمة الذكية، وإدارة المشاريع التقنية. وأسعى إلى المساهمة في تصميم وتنفيذ حلول تقنية تعالج التحديات المؤسسية، وتحسن كفاءة العمليات، وتدعم اتخاذ القرارات المبنية على البيانات.',
 
-      career4Title: 'التميز العملي',
-      career4Text:
-        'أريد أيضاً الحفاظ على مهاراتي التطويرية العملية وتعزيزها، مما يسمح لي بفهم عميق لكيفية تصميم الحلول التقنية وتطويرها وتنفيذها.',
-    },
-
+  career4Title: 'التطوير العملي والابتكار',
+  career4Text:
+    'إلى جانب طموحاتي الأكاديمية والمهنية، أحرص على الاستمرار في ممارسة تطوير البرمجيات والتطبيقات العملية للذكاء الاصطناعي. وأسعى إلى مواصلة بناء تطبيقات الويب والهواتف الذكية، وتطوير النماذج الذكية، واستكشاف حلول الأتمتة، وإنشاء أنظمة متكاملة من الفكرة إلى التنفيذ. وأرى أن الحفاظ على مهارات تقنية تطبيقية قوية أمر أساسي لتحقيق هدفي في الربط بين التطوير البرمجي، وتحليل الأنظمة، واحتياجات الأعمال.',
+},
     // =========================
     // Projects Page & Modal
     // =========================
